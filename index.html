@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 2: Пиксельные Эмодзи в Piskel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="bg-glow blob-1"></div>
+<div class="bg-glow blob-2"></div>
+<div class="bg-glow blob-3"></div>
+
+<div class="presentation-container">
+    
+    <div class="slide active flex-center" id="slide-1">
+        <div class="badge purple">Урок 2</div>
+        <h1 class="title-main" style="font-size: 3.5rem;">Пиксельные Эмодзи</h1>
+        <p class="subtitle">Цвет, эмоции и магия отмены времени 🎨</p>
+        <div class="hero-icons mt-20">
+            <div class="floating-icon">😄</div>
+            <div class="floating-icon" style="animation-delay: 0.5s;">😡</div>
+            <div class="floating-icon" style="animation-delay: 1s;">🥶</div>
+        </div>
+        <button class="btn-primary mt-20" onclick="nextSlide()">Начать творить! 🚀</button>
+    </div>
+
+    <div class="slide flex-center" id="slide-2">
+        <div class="badge blue">План</div>
+        <h2>Что мы сегодня сделаем?</h2>
+        <p class="theory-text" style="color: var(--text-muted); margin-bottom: 25px;">Художники, сегодня в нашем меню:</p>
+        
+        <div style="display: flex; justify-content: space-between; gap: 20px; width: 100%; box-sizing: border-box;">
+            <div class="info-card" style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; padding: 30px 20px;">
+                <div style="font-size: 3.5rem; margin-bottom: 15px;">⏳</div>
+                <h3 style="font-size: 1.4rem; margin-bottom: 10px;">Отмена</h3>
+                <p style="font-size: 1.15rem; margin: 0; line-height: 1.5;">Освоим "Магию Времени" — научимся стирать ошибки в один клик.</p>
+            </div>
+            
+            <div class="info-card" style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; padding: 30px 20px;">
+                <div style="font-size: 3.5rem; margin-bottom: 15px;">🟢</div>
+                <h3 style="font-size: 1.4rem; margin-bottom: 10px;">Инструмент</h3>
+                <p style="font-size: 1.15rem; margin: 0; line-height: 1.5;">Изучим, как работает идеальный Круг.</p>
+            </div>
+            
+            <div class="info-card" style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; padding: 30px 20px;">
+                <div style="font-size: 3.5rem; margin-bottom: 15px;">🎭</div>
+                <h3 style="font-size: 1.4rem; margin-bottom: 10px;">Эмоции</h3>
+                <p style="font-size: 1.15rem; margin: 0; line-height: 1.5;">Узнаем, как цвет передает настроение, и нарисуем свой смайлик!</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-3">
+        <div class="badge orange">Важный навык</div>
+        <h2>Магия Времени: Ctrl + Z 🪄</h2>
+        <p class="theory-text mb-10">Рука дрогнула? Случайно закрасил пол-экрана черным? Не бери ластик!</p>
+        
+        <div class="ui-guide mt-10 w-100">
+            <div class="task-card border-orange text-left" style="flex: 1.2;">
+                <h3 style="margin-bottom: 10px;">Как отменить ошибку:</h3>
+                <ul class="custom-list" style="font-size: 1.15rem;">
+                    <li>Найди на клавиатуре кнопку <b>Ctrl</b> (в самом нижнем левом углу).</li>
+                    <li>Зажми её одним пальцем и не отпускай.</li>
+                    <li>Вторым пальцем нажми кнопку <b>Z</b> (это русская буква Я).</li>
+                    <li><i>Оп! Ошибка исчезла, как будто её и не было!</i></li>
+                    <li style="color: var(--text-muted); font-size: 1rem; margin-top: 10px;">*Если у тебя компьютер Mac (Apple), нажимай <b>Cmd + Z</b>.</li>
+                </ul>
+            </div>
+            <div style="flex: 1; display: flex; justify-content: center; align-items: center;">
+                <img src="img/ctrl-z.png" alt="Клавиатура Ctrl Z" style="max-width: 100%; max-height: 300px; object-fit: contain; border-radius: 12px; box-shadow: var(--shadow-soft);">
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-4">
+        <div class="badge green">Новый инструмент</div>
+        <h2>Идеальный Шар 🟢</h2>
+        <p class="theory-text mb-10">Сделаем идеально круглую базу для нашего эмодзи!</p>
+        
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; width: 100%;">
+            <div class="info-card eq-card" style="padding: 25px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                <div class="step-circle" style="width: 45px; height: 45px; font-size: 1.5rem; margin-bottom: 15px;">1</div>
+                <p style="font-size: 1.2rem; margin: 0; font-weight: 700; text-align: center;">Слева на панели найди инструмент <b>Круг (Circle tool)</b>.</p>
+                <img src="img/circle-tool.png" alt="Круг инструмент" style="width: 100%; max-height: 240px; object-fit: contain; margin-top: 20px; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.15));">
+            </div>
+            <div class="info-card eq-card" style="padding: 25px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                <div class="step-circle" style="width: 45px; height: 45px; font-size: 1.5rem; margin-bottom: 15px;">2</div>
+                <p style="font-size: 1.2rem; margin: 0; font-weight: 700; text-align: center;">Зажми ЛЕВУЮ кнопку мыши и потяни. <br><br><span style="color: var(--accent-orange);">Секрет:</span> Зажми <b>Shift</b>, и круг будет ровным!</p>
+                <img src="img/shift-key.png" alt="Кнопка Shift" style="width: 100%; max-height: 200px; object-fit: contain; margin-top: 20px; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.15));">
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-5">
+        <div class="badge purple">Теория</div>
+        <h2>Цвет и Настроение 🎨</h2>
+        <p class="theory-text mb-10">Художники передают эмоции не только через лицо, но и через <b>ЦВЕТ</b>.</p>
+        
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; width: 100%;">
+            <div class="info-card" style="display: flex; align-items: center; gap: 10px; padding: 15px; border-left: 8px solid var(--accent-yellow);">
+                <div style="font-size: 2.2rem;">🟡</div>
+                <div class="text-left">
+                    <h3 style="margin: 0 0 5px 0; font-size: 1.05rem;">Желтый</h3>
+                    <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">Радость, веселье, счастье.</p>
+                </div>
+            </div>
+            <div class="info-card" style="display: flex; align-items: center; gap: 10px; padding: 15px; border-left: 8px solid #E53E3E;">
+                <div style="font-size: 2.2rem;">🔴</div>
+                <div class="text-left">
+                    <h3 style="margin: 0 0 5px 0; font-size: 1.05rem;">Красный</h3>
+                    <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">Злость, гнев, напряжение.</p>
+                </div>
+            </div>
+            <div class="info-card" style="display: flex; align-items: center; gap: 10px; padding: 15px; border-left: 8px solid var(--accent-blue);">
+                <div style="font-size: 2.2rem;">🔵</div>
+                <div class="text-left">
+                    <h3 style="margin: 0 0 5px 0; font-size: 1.05rem;">Синий</h3>
+                    <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">Грусть, печаль, тоска.</p>
+                </div>
+            </div>
+            <div class="info-card" style="display: flex; align-items: center; gap: 10px; padding: 15px; border-left: 8px solid var(--accent-green);">
+                <div style="font-size: 2.2rem;">🟢</div>
+                <div class="text-left">
+                    <h3 style="margin: 0 0 5px 0; font-size: 1.05rem;">Зеленый</h3>
+                    <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">Отвращение, зависть.</p>
+                </div>
+            </div>
+            <div class="info-card" style="display: flex; align-items: center; gap: 10px; padding: 15px; border-left: 8px solid var(--accent-pink);">
+                <div style="font-size: 2.2rem;">🌸</div>
+                <div class="text-left">
+                    <h3 style="margin: 0 0 5px 0; font-size: 1.05rem;">Розовый</h3>
+                    <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">Влюбленность, смущение.</p>
+                </div>
+            </div>
+            <div class="info-card" style="display: flex; align-items: center; gap: 10px; padding: 15px; border-left: 8px solid var(--accent-purple);">
+                <div style="font-size: 2.2rem;">🟣</div>
+                <div class="text-left">
+                    <h3 style="margin: 0 0 5px 0; font-size: 1.05rem;">Фиолетовый</h3>
+                    <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">Страх, испуг, тревога.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-6">
+        <div class="badge pink">Этап 1</div>
+        <h2>База Эмодзи 😶</h2>
+        <p class="theory-text mb-10">Заходим по ссылке: <a href="https://www.piskelapp.com" target="_blank" class="custom-link">piskelapp.com</a> и нажимаем <i>Create Sprite</i>.</p>
+        
+        <div class="ui-guide mt-10 w-100">
+            <div class="ui-text text-left" style="flex: 1.2; padding: 20px;">
+                <ul class="custom-list" style="margin: 0; font-size: 1.15rem;">
+                    <li>Выбери цвет своего настроения.</li>
+                    <li>Нарисуй большой <b>Круг</b> почти на весь холст (оставь чуть-чуть пустого места по краям).</li>
+                    <li>Возьми <b>Ведерко (Paint bucket)</b> и залей круг.</li>
+                    <li><i>Ошибся? Жми Ctrl+Z!</i></li>
+                </ul>
+            </div>
+            <div style="flex: 1; display: flex; justify-content: center; align-items: center;">
+                <img src="img/emoji-base.png" alt="База эмодзи" style="max-width: 100%; max-height: 280px; object-fit: contain; border-radius: 12px; box-shadow: var(--shadow-soft);">
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-7">
+        <div class="badge blue">Этап 2</div>
+        <h2>Лицо и Эмоции 👀</h2>
+        <p class="theory-text">Пришло время оживить наш кружочек!</p>
+        
+        <div class="ui-guide mt-10 w-100">
+            <div style="flex: 1; display: flex; justify-content: center; align-items: center;">
+                <img src="img/emoji-face.png" alt="Лица эмодзи" style="max-width: 100%; max-height: 280px; object-fit: contain; border-radius: 12px; box-shadow: var(--shadow-soft);">
+            </div>
+            <div class="task-card border-blue text-left" style="flex: 1.2;">
+                <ul class="custom-list" style="font-size: 1.15rem;">
+                    <li>Нарисуй глаза. Можно рисовать от руки, а можно включить <b>Симметрию (Mirror Pen)</b>, чтобы они получились одинаковыми!</li>
+                    <li>Добавь <b>блики</b> (1-2 белых пикселя в глазах), чтобы взгляд стал живым и ярким.</li>
+                    <li>Нарисуй рот, который подходит под цвет: широкая улыбка для желтого смайла, опущенные губы для синего, зубки для красного!</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-8">
+        <div class="badge yellow">Этап 3</div>
+        <h1 class="title-main" style="font-size: 3rem;">Крутые Детали ✨</h1>
+        <p class="theory-text mb-10">Добавим нашему смайлику уникальный характер.</p>
+        
+        <div class="ui-guide mt-10 w-100">
+            <div class="task-card border-yellow text-left" style="flex: 1.3;">
+                <ul class="custom-list" style="line-height: 1.5; margin: 0;">
+                    <li>😎 <b>Аксессуары:</b> Нарисуй крутые солнцезащитные очки, кепку или милый бантик!</li>
+                    <li>✨ <b>Эффекты:</b> Добавь слезы для грустного, сердечки вместо глаз для влюбленного или пар из ушей для злого!</li>
+                    <li><i>Помни: если линия пошла криво, нажимай Ctrl+Z.</i></li>
+                </ul>
+            </div>
+            <div style="flex: 1; display: flex; justify-content: center; align-items: center;">
+                <img src="img/emoji-details.png" alt="Готовые смайлы с деталями" style="max-width: 100%; max-height: 300px; object-fit: contain; border-radius: 12px;">
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-9">
+        <div class="badge orange">Секретная Миссия</div>
+        <h1 class="title-main" style="font-size: 3rem;">Другое настроение 🎭</h1>
+        <p class="theory-text mb-10">Уже закончил свой первый смайлик? Отлично! У нас есть спецзадание.</p>
+        
+        <div class="task-card border-orange text-left w-100 mt-10" style="padding: 20px 30px;">
+            <h3 style="margin-bottom: 10px;">Создай противоположность:</h3>
+            <p style="font-size: 1.2rem; line-height: 1.5; margin-bottom: 10px;">Нажми <b>Create Sprite</b> еще раз и нарисуй эмодзи с совершенно другой эмоцией!</p>
+            <ul class="custom-list" style="line-height: 1.5; margin: 0;">
+                <li>Был радостный желтый? ➡️ Нарисуй грустного синего! 🔵</li>
+                <li>Был злой красный? ➡️ Нарисуй милого розового! 🌸</li>
+                <li>Был испуганный фиолетовый? ➡️ Нарисуй веселого желтого! 🟡</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-10">
+        <div class="badge green">Финал</div>
+        <h2>Сохраняем Эмодзи 💾</h2>
+        <p class="theory-text mb-10">Смайлик готов отправиться в твою коллекцию!</p>
+        
+        <div class="ui-guide w-100">
+            <div style="flex: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
+                <div class="info-card eq-card" style="padding: 10px;">
+                    <div class="step-circle" style="width: 35px; height: 35px; font-size: 1.1rem; margin-bottom: 5px;">1</div>
+                    <p style="font-size: 0.95rem; margin: 0; font-weight: 700;">Иконка <b>Export</b> (Гора).</p>
+                </div>
+                <div class="info-card eq-card" style="padding: 10px;">
+                    <div class="step-circle" style="width: 35px; height: 35px; font-size: 1.1rem; margin-bottom: 5px;">2</div>
+                    <p style="font-size: 0.95rem; margin: 0; font-weight: 700;">Ползунок <b>Scale</b> вправо (увеличиваем качество!).</p>
+                </div>
+                <div class="info-card eq-card" style="padding: 10px;">
+                    <div class="step-circle" style="width: 35px; height: 35px; font-size: 1.1rem; margin-bottom: 5px;">3</div>
+                    <p style="font-size: 0.95rem; margin: 0; font-weight: 700;">Вкладка <b>PNG</b>.</p>
+                </div>
+                <div class="info-card eq-card" style="padding: 10px;">
+                    <div class="step-circle" style="width: 35px; height: 35px; font-size: 1.1rem; margin-bottom: 5px;">4</div>
+                    <p style="font-size: 0.95rem; margin: 0; font-weight: 700;">Желтая кнопка <b>Download</b>.</p>
+                </div>
+            </div>
+            <div style="flex: 1.8; display: flex; justify-content: center; align-items: center;">
+                <img src="img/piskel-export.png" alt="Панель экспорта" style="max-width: 100%; max-height: 400px; object-fit: contain; border-radius: 12px; box-shadow: var(--shadow-soft);">
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-11">
+        <div class="badge purple">Игра</div>
+        <h2>Викторина от Художника 🧠</h2>
+        <p class="theory-text mb-10">Давайте проверим, кто запомнил все секреты программы!</p>
+        
+        <div style="display: flex; flex-direction: column; gap: 12px; width: 100%; margin-top: 10px;">
+            <div class="quiz-row" onclick="this.classList.toggle('revealed')">
+                <p class="quiz-q">1. Какую кнопку зажать на клавиатуре, чтобы круг получился идеально ровным?</p>
+                <p class="quiz-a">Кнопку Shift ⬆️</p>
+            </div>
+            <div class="quiz-row" onclick="this.classList.toggle('revealed')">
+                <p class="quiz-q">2. Ой, я случайно закрасил весь холст черным! Какие две кнопки отменят действие?</p>
+                <p class="quiz-a">Ctrl + Z 🪄</p>
+            </div>
+            <div class="quiz-row" onclick="this.classList.toggle('revealed')">
+                <p class="quiz-q">3. Если я хочу нарисовать сердитый смайлик, какой цвет лучше выбрать?</p>
+                <p class="quiz-a">Красный 🔴</p>
+            </div>
+            <div class="quiz-row" onclick="this.classList.toggle('revealed')">
+                <p class="quiz-q">4. Каким инструментом нарисовать глаза ровно с двух сторон?</p>
+                <p class="quiz-a">Симметрией 🦋</p>
+            </div>
+            <div class="quiz-row" onclick="this.classList.toggle('revealed')">
+                <p class="quiz-q">5. В какой вкладке (3 буквы) мы сохраняем картинку?</p>
+                <p class="quiz-a">PNG 🖼️</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-12">
+        <div class="badge orange">Чат-Баттл</div>
+        <h1 class="title-main" style="font-size: 3.5rem;">Вопрос 1 ⚡</h1>
+        <p class="theory-text mt-10" style="font-size: 1.5rem;">Пишем правильную <b>цифру</b> в чат!</p>
+        
+        <div class="info-card mt-10 w-100" style="padding: 30px;">
+            <h2 style="margin-bottom: 20px; font-size: 2rem;">Как быстро отменить случайную ошибку?</h2>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                <button class="quiz-btn" onclick="revealAnswer(this, false)">1. Нажать пробел</button>
+                <button class="quiz-btn" onclick="revealAnswer(this, true)">2. Нажать Ctrl + Z</button>
+                <button class="quiz-btn" onclick="revealAnswer(this, false)">3. Зажать Shift</button>
+                <button class="quiz-btn" onclick="revealAnswer(this, false)">4. Выдернуть шнур</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-13">
+        <div class="badge orange">Чат-Баттл</div>
+        <h1 class="title-main" style="font-size: 3.5rem;">Вопрос 2 ⚡</h1>
+        <p class="theory-text mt-10" style="font-size: 1.5rem;">Готовы? Печатаем <b>цифру</b> в чат!</p>
+        
+        <div class="info-card mt-10 w-100" style="padding: 30px;">
+            <h2 style="margin-bottom: 20px; font-size: 2rem;">Как нарисовать идеально ровный круг?</h2>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                <button class="quiz-btn" onclick="revealAnswer(this, false)">1. Очень стараться мышкой</button>
+                <button class="quiz-btn" onclick="revealAnswer(this, false)">2. Использовать Ведерко</button>
+                <button class="quiz-btn" onclick="revealAnswer(this, false)">3. Нажать Ctrl + Z</button>
+                <button class="quiz-btn" onclick="revealAnswer(this, true)">4. Зажать кнопку Shift</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-14">
+        <div class="badge orange">Чат-Баттл</div>
+        <h1 class="title-main" style="font-size: 3.5rem;">Вопрос 3 ⚡</h1>
+        <p class="theory-text mt-10" style="font-size: 1.5rem;">Последний вопрос! Печатаем <b>цифру</b>!</p>
+        
+        <div class="info-card mt-10 w-100" style="padding: 30px;">
+            <h2 style="margin-bottom: 20px; font-size: 2rem;">Каким инструментом закрасить смайлик внутри?</h2>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                <button class="quiz-btn" onclick="revealAnswer(this, false)">1. Карандашом (Pen tool)</button>
+                <button class="quiz-btn" onclick="revealAnswer(this, true)">2. Ведерком (Paint bucket)</button>
+                <button class="quiz-btn" onclick="revealAnswer(this, false)">3. Ластиком (Eraser tool)</button>
+                <button class="quiz-btn" onclick="revealAnswer(this, false)">4. Симметрией (Mirror)</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-15">
+        <div class="badge blue">Итоги</div>
+        <h1 class="title-gradient" style="font-size: 4rem;">Наши достижения 🎉</h1>
+        
+        <div class="info-card mt-20 w-100 text-left" style="padding: 30px 40px; border-left: 8px solid var(--accent-blue);">
+            <ul class="custom-list" style="font-size: 1.3rem; line-height: 1.8; margin: 0;">
+                <li>✅ Узнали секрет "Магии Времени" — отмена через <b>Ctrl + Z</b>.</li>
+                <li>✅ Научились рисовать ровные шары инструментом <b>Круг</b>.</li>
+                <li>✅ Поняли, как цвета связаны с нашим настроением.</li>
+                <li>✅ Нарисовали крутого Пиксельного Эмодзи с уникальными деталями.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide flex-center" id="slide-16">
+        <div class="badge pink">Опрос</div>
+        <h1 class="title-main" style="font-size: 4rem;">Оцени свои успехи!</h1>
+        <p class="theory-text mt-10" style="font-size: 1.5rem;">Какое у тебя настроение? Напиши цифру в чат!</p>
+        
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; width: 100%; margin-top: 15px;">
+            <div class="info-card eq-card" style="position: relative;">
+                <div class="step-circle" style="width: 40px; height: 40px; font-size: 1.3rem; margin: 0 auto 10px; background: var(--accent-pink);">1</div>
+                <div style="font-size: 4rem; margin-bottom: 5px;">🤩</div>
+                <h3 style="font-size: 1.3rem; margin-bottom: 5px;">Супер!</h3>
+                <p style="font-size: 1rem; margin:0;">Всё получилось!</p>
+            </div>
+            <div class="info-card eq-card" style="position: relative;">
+                <div class="step-circle" style="width: 40px; height: 40px; font-size: 1.3rem; margin: 0 auto 10px; background: var(--accent-blue);">2</div>
+                <div style="font-size: 4rem; margin-bottom: 5px;">🙂</div>
+                <h3 style="font-size: 1.3rem; margin-bottom: 5px;">Хорошо</h3>
+                <p style="font-size: 1rem; margin:0;">Было интересно!</p>
+            </div>
+            <div class="info-card eq-card" style="position: relative;">
+                <div class="step-circle" style="width: 40px; height: 40px; font-size: 1.3rem; margin: 0 auto 10px; background: var(--accent-orange);">3</div>
+                <div style="font-size: 4rem; margin-bottom: 5px;">🤔</div>
+                <h3 style="font-size: 1.3rem; margin-bottom: 5px;">Сложно</h3>
+                <p style="font-size: 1rem; margin:0;">Остались вопросы.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button class="nav-btn" id="btn-prev" onclick="prevSlide()" disabled>◀ Назад</button>
+        <span id="slide-counter">1 / 16</span>
+        <button class="nav-btn" id="btn-next" onclick="nextSlide()">Дальше ▶</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
